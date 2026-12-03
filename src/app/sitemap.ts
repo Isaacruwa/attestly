@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { GLOSSARY_TERMS } from "@/lib/glossary";
 
-const CONTENT_UPDATED = new Date("2026-11-23");
+const CONTENT_UPDATED = new Date("2026-12-03");
 const SITE_UPDATED = new Date("2026-10-30");
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -76,6 +76,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${base}/guides/soc-2-vs-eu-ai-act-trust-page`,
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: `${base}/guides/ai-agent-compliance-eu-ai-act`,
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: `${base}/guides/high-risk-ai-examples`,
