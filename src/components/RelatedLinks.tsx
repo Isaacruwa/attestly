@@ -12,6 +12,7 @@ const CONTENT: { href: string; label: string }[] = [
   { href: "/guides/compliance-trust-center", label: "How to build a compliance trust center for an AI system" },
   { href: "/guides/ai-trust-center-examples", label: "AI trust center examples: sample layout and wording" },
   { href: "/guides/soc-2-vs-eu-ai-act-trust-page", label: "SOC 2 trust page vs EU AI Act trust page" },
+  { href: "/guides/ai-agent-compliance-eu-ai-act", label: "AI agent compliance under the EU AI Act" },
   { href: "/guides/high-risk-ai-examples", label: "High-risk AI systems under Annex III: examples" },
   { href: "/glossary/annex-iv-technical-documentation", label: "Glossary: Annex IV technical documentation" },
   { href: "/glossary/high-risk-ai-system", label: "Glossary: high-risk AI system" },
