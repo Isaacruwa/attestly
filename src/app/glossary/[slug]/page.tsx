@@ -43,6 +43,15 @@ export default function GlossaryTermPage({ params }: { params: { slug: string } 
         changed multiple times in 2026 — verify current status before making compliance decisions.
       </div>
 
+      {params.slug === "ai-agent-compliance-documentation" && (
+        <p style={{ fontSize: 15, lineHeight: 1.7, marginBottom: 24 }}>
+          Want the full picture?{" "}
+          <Link href="/guides/ai-agent-compliance-eu-ai-act" style={{ color: "var(--color-primary)" }}>
+            Read the guide: AI agent compliance under the EU AI Act →
+          </Link>
+        </p>
+      )}
+
       {params.slug === "compliance-trust-center" && (
         <p style={{ fontSize: 15, lineHeight: 1.7, marginBottom: 24 }}>
           Setting one up?{" "}
