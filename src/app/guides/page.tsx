@@ -45,6 +45,11 @@ const GUIDES = [
     desc: "What each kind of trust page proves, and how to run both without overclaiming.",
   },
   {
+    slug: "ai-agent-compliance-eu-ai-act",
+    title: "AI agent compliance under the EU AI Act: what actually applies",
+    desc: "How to classify an AI agent, which high-risk duties apply, and why agents are harder to document.",
+  },
+  {
     slug: "high-risk-ai-examples",
     title: "High-risk AI systems under Annex III: classification examples",
     desc: "Worked examples of AI systems that do and don't fall into Annex III's high-risk categories.",
